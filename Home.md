@@ -92,6 +92,9 @@ Battery: A battery is a device, which consists of various voltaic cells. Each vo
 |1|Arduino Wi-Fi adapter(Electronic) | Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.| https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/|
 |2| Motors, Chassis(Mechanical) | Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment | https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/ |
 |3| IR-sensor(ELectronic) | An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings |  https://www.instructables.com/id/Infrared-Fighting-Tank/ | 
+|4| Servomotor(Mechanical) | A servo motor is an electrical device which can push or rotate an object with great precision | |
+|5| Circuit Board(Electronic) | The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer. | https://www.instructables.com/id/Arduino-Bluetooth-Controlled-Tank/ |
+|6| 180 rotation micro servo's | Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.| |	
 
 
 
