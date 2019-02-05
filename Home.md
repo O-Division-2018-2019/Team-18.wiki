@@ -28,17 +28,6 @@ entertainment type keyboard instrument playing robots.
 1. https://www.sciencemag.org/news/2018/12/listen-piano-playing-robot-hit-all-right-notes?r3f_986=http://www.google.com/
 1. https://youtu.be/mC0DbL9H6cM
 1. https://youtu.be/PtI8JBF0pCU
-Squarepusher x Z-Machines
-In 2014, British musician Squarepusher teamed up with a group of
-Japanese robotics engineers who had developed Z-Machines, a band of
-robotic musicians. Using electronic signals and mechanical responses,
-they can play with greater speed and precision than any human.
-Squarepusher wrote the music with this in mind, and the result is some
-combination of prog-rock, jazz and 8-bit sound effects. German &quot;metal&quot;
-band Compressorhead uses technology similar to Z-Machines&#39;, but with
-more recognizable instruments—and they play more recognizable
-music: Motörhead&#39;s &quot;Ace of Spades.&quot;
-
 
 
 # existing solutions
