@@ -85,13 +85,14 @@ Wifi adapter: Wi-Fi is a high-speed internet connection and network connection w
 Servo motor: A servo motor is an electrical device which can push or rotate an object with high precision. If you want to rotate an object at some specific angles or distance, then you use a servo motor. It is just made up of the simple motor which runs through servo mechanism. If the motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in small and lightweight packages. Due to these features, they are being used in many applications like a toy car
 
 Battery: A battery is a device, which consists of various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cations move, i.e. the cathode or positive electrode.
-/***
+
+
 |Sl.no|Components|Working principle identified|Links|
 |-----|----------|----------------------------|-----|
-| 1. |Arduino Wi-Fi adapter(Electronic) | Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires. | https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/ |
-| 2. | Motors, Chassis(Mechanical) | Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment | https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/ |
-| 3. | IR-sensor(ELectronic) | An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings |  https://www.instructables.com/id/Infrared-Fighting-Tank/ | 
-***/
+|1|Arduino Wi-Fi adapter(Electronic) | Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.| https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/|
+|2| Motors, Chassis(Mechanical) | Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment | https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/ |
+|3| IR-sensor(ELectronic) | An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings |  https://www.instructables.com/id/Infrared-Fighting-Tank/ | 
+
 
 
 
