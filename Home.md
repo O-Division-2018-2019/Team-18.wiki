@@ -19,7 +19,7 @@ considerations of manufacturing cost and market demand, education, leisure, and 
 robots are going to be the top choices for future investments. In this study we plan to focus our research on
 entertainment type keyboard instrument playing robots. 
 
-### 1.source of information
+### 1.Source for information are
 1. https://youtu.be/IwuiOwZrzCM
 1. https://www.instructables.com/id/Robotic-Piano-Player/
 1. https://www.pc-control.co.uk/control/articles/article2.php
