@@ -1,9 +1,9 @@
 # **Pertinent Information**
 
-## Need statement:
+## Need statement :
  For an upcoming event in KLETECH there is a need for robot which can play musical instrument to entertain audience  
 ## Pertinent information
-### Introduction:-
+### Introduction :-
 The trends of robotics research has been getting more popular in recent years, while there have been
 continuous appearance of various types of robots in domestic and international media with applications
 ranging from education, entertainment, medical care, to home care service. This is an indication that the
@@ -32,40 +32,40 @@ entertainment type keyboard instrument playing robots.
 
 
 
-# Existing solutions:
-## 1.1 Robotic Piano Player
+## Existing solutions :
+###  1.1 Robotic Piano Player
 Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. 
 
-![](https://www.robotshop.com/community/uploads/d/e/demej00/imported/Robot_Piano_2.jpg)
+![](https://cdn.instructables.com/FMN/446E/I8H6AHR6/FMN446EI8H6AHR6.LARGE.jpg?auto=webp&width=400)
 
 Fig 1.1 Robotic piano player
 
-## 1.2 Robotic Drum
+### 1.2 Robotic Drum
 This drumming robot consists of two drumsticks controlled by an Arduino, and all of the beats will be written directly into the software of the Arduino. The drivetrain operating the drumsticks functions by turning a spindle/driveshaft which pulls a string that draws the drumstick down to the surface for a strike. After the strike, a return spring will draw the drumstick up while unwinding the spindle to be ready for another strike.
 
 ![](https://i0.wp.com/makezine.com/wp-content/uploads/2015/06/Intro_1_PonytrapDrumRobot.jpg?resize=620%2C465&ssl=1)
 
 Fig 1.2 Robotic Drum
 
-## 1.3 Guitar Robot
+### 1.3 Guitar Robot
 The guitar itself is placed horizontally on a smooth and even surface where handcrafted supports keep the various actuators mounted in place. Each servo motor is equipped with a pick allowing it to pluck away with precision, while six stepper motors located near the handle are used to correspond to a note. The motors, drivers and switches are all powered by the Arduino.
 
 ![](https://atmelcorporation.files.wordpress.com/2015/10/guit.png)
 
 Fig 1.3 Guitar Robot
 
-## 1.4 Bagpipe-Playing robot
+### 1.4 Bagpipe-Playing robot
 XenonJohn has built with his Ardu McDuino bot that uses a pair of 3D-printed prosthetic hands to autonomously play a bagpipe’s chanter.Powered by an Arduino Mega 2560, the Ardu McDuino is an impressive creation to see in action as its individually-articulated fingers are actually covering and uncovering the holes on a real bagpipe, producing the individual notes you hear. 
 
 ![](https://cdn.instructables.com/F4B/471I/IXLA731M/F4B471IIXLA731M.LARGE.jpg?auto=webp)
 
 Fig 1.4 Bagpipe-Playing robot
 
-# **Components, subcomponents needed for design**
+## Components, subcomponents needed for design
 
 •DC motor  •Ardunio  •Solar cell  •Battery (for storage)  •Chassis  •Wi-Fi adapter  •360 rotation servo motor  •Micro-Speaker
 
-# **Working Principle**
+## Working Principle
 
 DC motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
 
@@ -78,14 +78,49 @@ Servo motor: A servo motor is an electrical device which can push or rotate an o
 Battery: A battery is a device, which consists of various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cations move, i.e. the cathode or positive electrode.
 
 
-|Sl.no|Components|Working principle identified|Links|
-|-----|----------|----------------------------|-----|
+| Sl.no| Components | Mechanisms | Links |
+|------|------------|------------|-------|
 |1|Arduino Wi-Fi adapter(Electronic) | Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.|  https://www.instructables.com/id/Robotic-Piano-Player/|
 | | Motors, Chassis(Mechanical) | Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment |  |
 |2| IR-sensor(ELectronic) | An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings |  https://makezine.com/projects/make-robotic-drum-using-arduino-uno/ | 
 | | Servomotor(Mechanical) | A servo motor is an electrical device which can push or rotate an object with great precision | |
 |3| Circuit Board(Electronic) | The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer. | https://www.instructables.com/id/Ardu-McDuino-Bagpipe-Playing-Robot-chanter/ |
 | | 180 rotation micro servo's | Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.| |	
+
+| Sl.no | Component | Price |
+|-------|-----------|-------|
+| 1. | Arduino Wi-Fi adapter | 230 |
+| 2. | IR-sensor(ELectronic) | 86 |
+| 3. | Circuit Board(Electronic) | 50 |
+| 4. | Motors, Chassis(Mechanical) | 120 |
+| 5. | Servomotor(Mechanical) | 125 |
+| 6. | 180 rotation micro servo's | 110 |
+|    | Total | 721 |
+
+## References
+
+(1) www.google.com
+
+(2) www.instructables.com
+
+(3) www.engineersgarage.com
+
+(4) www.Wikipedia.com
+
+(5) www.Youtube.com
+
+(6) www.laughingsquid.com
+
+(7) www.sciencemag.org
+
+(8) www.makezine.com
+
+
+
+
+
+
+
 
 
 
