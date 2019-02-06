@@ -1,6 +1,9 @@
-# **1.1 need statement**
+# 1.Problem Definition
+***
+
+# **1.1 Need statement**
 For an upcoming event in KLETECH there is a need for robot which can play musical instruments to entertain audience
-## 1.3 Questions asked to client / users for
+## 1.2 Questions asked to client / users for
 arriving at the objectives, functions and
 constraints
 
@@ -16,7 +19,7 @@ constraints
 | 8    | should the bot display the song while it is playing? |
 | 9    | should the bot play pleasant or unpleasant music? |
 | 10   | what time period the bot should play the music? 
-### 1.4 List Of Objectives
+### 1.3 List Of Objectives
 
 | Sl No | Qbjective |
 |-------|-----------|
@@ -26,7 +29,7 @@ constraints
 | 4     |The robot should play only pleasant music|
 | 5     |The robot should be portable|
 
-****1.5 Segregated Objectives****
+****1.4 Segregated Objectives****
 
 |Category 1:Cost |Category 2:Performance|Category 3:User Friendly|
 |----------------|----------------------|------------------------|
@@ -37,7 +40,7 @@ Design a automated musical bot which should be user friendly and
 affordable and also should play pleasant music rather than
 unpleasant music and it should be portable. 
 
-### 1.6 Constraints to the problem
+### 1.5 Constraints to the problem
 1.Cost of the musical bot (Rs.5000).
 2.The bot should be ready within the stipulated time(within 4 months).
 3.Size of the musical bot(40cm x 25cm).
@@ -51,7 +54,7 @@ prepared within 4 months of time period and size of the bot should be around 40c
 such that the weight of the bot should not exceed 1kg and the instrument played by the bot
 should be xylophone and battery backup should be appropriate.
 
-**### 1.7 Functions of the musical bot **
+**### 1.6 Functions of the musical bot **
 1.The bot can play only moderate tunes.
 2.The bot should be able to identify the keys of the instrument.
 3.To change the musical tune automatically.
@@ -68,7 +71,7 @@ change the musical tune automatically. The movement of the arms
 of the bot should be synchronised with the musical tune such that
 the frequency should be in a particular range. 
 
-### 1.8 Pair wise Comparison Chart(PCC)
+### 1.7 Pair wise Comparison Chart(PCC)
 
 |           |User Friendly|Cost effective|Fully automated|Pleasant music|Portable|total score|
 |-----------|-------------|--------------|---------------|--------------|--------|-----------|
@@ -78,7 +81,7 @@ the frequency should be in a particular range.
 |Pleasant music|0|1|1|***|1|
 |Portable|0|0|0|0|***|1| 
 
-**1.9 Problem Definition(Objectives)**
+**1.8 Problem Definition(Objectives)**
 Design a automated musical bot which should be user friendly and
 affordable and also the bot should play pleasant music rather than
 unpleasant music also it should be portable so that the cost of the 
