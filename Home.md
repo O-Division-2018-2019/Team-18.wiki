@@ -33,37 +33,28 @@ entertainment type keyboard instrument playing robots.
 ## 1.1 Robotic Piano Player
 Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. 
 
-![](https://www.robotshop.com/community/uploads/d/e/demej00/imported/Robot_Piano_2.jpg)
-# ![]( https://www.robotshop.com/community/uploads/d/e/demej00/imported/Robot_Piano_4.jpg)# 
-fig 1.1robotic piano player
+![](https://www.robotshop.com/community/uploads/d/e/demej00/imported/Robot_Piano_2.jpg)# 
+Fig 1.1 Robotic piano player
 
-## 1.2 Squarepusher x Z-Machines
-In 2014, British musician Squarepusher teamed up with a group of
-Japanese robotics engineers who had developed Z-Machines, a band of
-robotic musicians. Using electronic signals and mechanical responses,
-they can play with greater speed and precision than any human.
-Squarepusher wrote the music with this in mind, and the result is some
-combination of prog-rock, jazz and 8-bit sound effects. German &quot;metal&quot;
-band Compressorhead uses technology similar to Z-Machines&#39;, but with
-more recognizable instruments—and they play more recognizable
-music: Motörhead&#39;s &quot;Ace of Spades.&quot;
-!
- https://www.youtube.com/watch?v=7MluikyEQF4
+## 1.2 Robotic Drum
+This drumming robot consists of two drumsticks controlled by an Arduino, and all of the beats will be written directly into the software of the Arduino. The drivetrain operating the drumsticks functions by turning a spindle/driveshaft which pulls a string that draws the drumstick down to the surface for a strike. After the strike, a return spring will draw the drumstick up while unwinding the spindle to be ready for another strike.
 
+![](https://i0.wp.com/makezine.com/wp-content/uploads/2015/06/Intro_1_PonytrapDrumRobot.jpg?resize=620%2C465&ssl=1)
+Fig 1.2 Robotic Drum
 
-
-### 1.3 Ro-Bow
+## 1.3 Ro-Bow
 While this may look like a violin on life support, it&#39;s actually a &quot;kinetic sculpture&quot; that
 uses electromagnetic actuators to move the bow, the robotic &quot;fingers&quot; and the violin
 itself. Unlike a human violinist who changes the angle of the bow for each string, the
 Ro-Bow changes the angle of the violin and keeps the bow straight.
 
-# 1.4 Bagpipe-Playing robot
-XenonJohn has built with his Ardu McDuino bot that uses a pair of 3D-printed prosthetic hands to autonomously play a bagpipe’s chanter.Powered by an Arduino Mega 2560, the Ardu McDuino is an impressive creation to see in action as its individually-articulated fingers are actually covering and uncovering the holes on a real bagpipe, producing the individual notes you hear. For the 12 of you who love the sound of bagpipes, you can get a full breakdown of how XenonJohn built this bot over on his Instructables page.
+## 1.4 Bagpipe-Playing robot
+XenonJohn has built with his Ardu McDuino bot that uses a pair of 3D-printed prosthetic hands to autonomously play a bagpipe’s chanter.Powered by an Arduino Mega 2560, the Ardu McDuino is an impressive creation to see in action as its individually-articulated fingers are actually covering and uncovering the holes on a real bagpipe, producing the individual notes you hear. 
+
 ![Fig1.4 bagpipe playing robot](https://i.all3dp.com/wp-content/uploads/2017/01/27034553/Bildschirmfoto-2017-01-13-um-13.55.07-e1484312555510-1284x725.png)
 
 # Components, subcomponents needed for design
-•	DC motor •	Ardunio •	Solar cell •	Battery (for storage) •	Chassis •	Wi-Fi adapter •	360 rotation servo motor •	Micro-Speaker
+•DC motor  •Ardunio  •Solar cell  •Battery (for storage)  •Chassis  •Wi-Fi adapter  •360 rotation servo motor  •Micro-Speaker
 
 ## Working Principle
 DC motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
