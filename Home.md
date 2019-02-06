@@ -1,10 +1,10 @@
 # **Pertinent Information**
 
 ## Need statement:
-### For an upcoming event in KLETECH there is a need for robot which can play musical instrument to entertain audience  
-### Pertinent information
-# Introduction:-
-## The trends of robotics research has been getting more popular in recent years, while there have been
+ For an upcoming event in KLETECH there is a need for robot which can play musical instrument to entertain audience  
+## Pertinent information
+### Introduction:-
+The trends of robotics research has been getting more popular in recent years, while there have been
 continuous appearance of various types of robots in domestic and international media with applications
 ranging from education, entertainment, medical care, to home care service. This is an indication that the
 scope of robot application has already been extended beyond the factory and entering our daily lives and
@@ -27,6 +27,9 @@ entertainment type keyboard instrument playing robots.
 1. https://www.sciencemag.org/news/2018/12/listen-piano-playing-robot-hit-all-right-notes?r3f_986=http://www.google.com/
 1. https://youtu.be/mC0DbL9H6cM
 1. https://youtu.be/PtI8JBF0pCU
+1. https://www.instructables.com/id/Ardu-McDuino-Bagpipe-Playing-Robot-chanter/
+1. https://makezine.com/projects/make-robotic-drum-using-arduino-uno/
+
 
 
 # Existing solutions:
@@ -58,10 +61,12 @@ XenonJohn has built with his Ardu McDuino bot that uses a pair of 3D-printed pro
 
 Fig 1.4 Bagpipe-Playing robot
 
-# Components, subcomponents needed for design
+# **Components, subcomponents needed for design**
+
 •DC motor  •Ardunio  •Solar cell  •Battery (for storage)  •Chassis  •Wi-Fi adapter  •360 rotation servo motor  •Micro-Speaker
 
-## Working Principle
+# **Working Principle**
+
 DC motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
 
 Ardunio: The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack, and a reset button. This contains all the required support needed for a microcontroller.
@@ -75,12 +80,12 @@ Battery: A battery is a device, which consists of various voltaic cells. Each vo
 
 |Sl.no|Components|Working principle identified|Links|
 |-----|----------|----------------------------|-----|
-|1|Arduino Wi-Fi adapter(Electronic) | Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.| https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/|
-|2| Motors, Chassis(Mechanical) | Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment | https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/ |
-|3| IR-sensor(ELectronic) | An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings |  https://www.instructables.com/id/Infrared-Fighting-Tank/ | 
-|4| Servomotor(Mechanical) | A servo motor is an electrical device which can push or rotate an object with great precision | |
-|5| Circuit Board(Electronic) | The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer. | https://www.instructables.com/id/Arduino-Bluetooth-Controlled-Tank/ |
-|6| 180 rotation micro servo's | Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.| |	
+|1|Arduino Wi-Fi adapter(Electronic) | Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.|  https://www.instructables.com/id/Robotic-Piano-Player/|
+| | Motors, Chassis(Mechanical) | Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment |  |
+|2| IR-sensor(ELectronic) | An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings |  https://makezine.com/projects/make-robotic-drum-using-arduino-uno/ | 
+| | Servomotor(Mechanical) | A servo motor is an electrical device which can push or rotate an object with great precision | |
+|3| Circuit Board(Electronic) | The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer. | https://www.instructables.com/id/Ardu-McDuino-Bagpipe-Playing-Robot-chanter/ |
+| | 180 rotation micro servo's | Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.| |	
 
 
 
