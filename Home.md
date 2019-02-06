@@ -19,7 +19,7 @@ considerations of manufacturing cost and market demand, education, leisure, and 
 robots are going to be the top choices for future investments. In this study we plan to focus our research on
 entertainment type keyboard instrument playing robots. 
 
-### 1.Source for information are
+### 1. Sources for information are
 1. https://youtu.be/IwuiOwZrzCM
 1. https://www.instructables.com/id/Robotic-Piano-Player/
 1. https://www.pc-control.co.uk/control/articles/article2.php
@@ -29,11 +29,13 @@ entertainment type keyboard instrument playing robots.
 1. https://youtu.be/PtI8JBF0pCU
 
 
-# existing solutions
-## 1.1Robotic Piano Player
+# Existing solutions:
+## 1.1 Robotic Piano Player
 Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. 
+
 ![](https://www.robotshop.com/community/uploads/d/e/demej00/imported/Robot_Piano_2.jpg)
-# ![]( https://www.robotshop.com/community/uploads/d/e/demej00/imported/Robot_Piano_4.jpg)# fig 1.1robotic piano player
+# ![]( https://www.robotshop.com/community/uploads/d/e/demej00/imported/Robot_Piano_4.jpg)# 
+fig 1.1robotic piano player
 
 ## 1.2 Squarepusher x Z-Machines
 In 2014, British musician Squarepusher teamed up with a group of
