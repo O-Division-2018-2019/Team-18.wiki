@@ -99,21 +99,14 @@ Battery: A battery is a device, which consists of various voltaic cells. Each vo
 
 ## References
 
-(1) www.google.com
-
-(2) www.instructables.com
-
-(3) www.engineersgarage.com
-
-(4) www.Wikipedia.com
-
-(5) www.Youtube.com
-
-(6) www.laughingsquid.com
-
-(7) www.sciencemag.org
-
-(8) www.makezine.com
+(1) www.google.com<br/>
+(2) www.instructables.com<br/>
+(3) www.engineersgarage.com<br/>
+(4) www.Wikipedia.com<br/>
+(5) www.Youtube.com<br/>
+(6) www.laughingsquid.com<br/>
+(7) www.sciencemag.org<br/>
+(8) www.makezine.com<br/>
 
 
 
