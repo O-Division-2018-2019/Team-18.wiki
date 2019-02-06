@@ -4,8 +4,7 @@
 ### For an upcoming event in KLETECH there is a need for robot which can play musical instrument to entertain audience  
 ### Pertinent information
 # Introduction:-
-## INTRODUCTION
-The trends of robotics research has been getting more popular in recent years, while there have been
+## The trends of robotics research has been getting more popular in recent years, while there have been
 continuous appearance of various types of robots in domestic and international media with applications
 ranging from education, entertainment, medical care, to home care service. This is an indication that the
 scope of robot application has already been extended beyond the factory and entering our daily lives and
