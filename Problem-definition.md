@@ -6,19 +6,25 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 ### 1.2 Questions asked to client / users for arriving at the objectives, functions and constraints
 
 
-| Q No | Questions |
-|------|-----------|
-| 1    | Which musical instrument should the bot play? |
-| 2    | What is the cost of the bot? |
-| 3    | Can the bot play fast and slow music? |
+| Q No | Questions |  Answers  |          |
+|------|-----------|-----------|----------|
+| 1    | Which musical instrument should the bot play? |The robot should play keyboard| Constraint |
+| 2    | What is the cost of the bot? |It should not exceed Rs.5000| Constraint |
+| 3    | Can the bot play fast and slow music? |it should play optimum music| Function |
 | 4    | What should be the colour of the bot? |
-| 5    | Is the musical bot fully automated or controlled manually? |
-| 6    | Is the bot portable? |
-| 7    | Should the bot display the song while it is playing? |
-| 8    | Should the bot play pleasant or unpleasant music? |
-| 9    | What time period the bot should play the music?  |
-| 10   | Is the bot accessible to any wireless connectivity?|
-| 12   | Is the bot accessible to voice controlled virtual assistant?|
+| 5    | Is the musical bot fully automated or controlled manually? |It should be fully automated| Objective |
+| 6    | Is the bot portable? |Yes it should be portable| Objective |
+| 7    | Should the bot display the song while it is playing? |Yes it should display song| Function |
+| 8    | Should the bot play pleasant or unpleasant music? |It should play pleasant music| Objective |
+| 9    | What time period the bot should play the music?  |It should play music for desired period of time| Objective |
+| 10   | Is the bot accessible to any wireless connectivity?|Yes it should be accessible to wireless connectivity| Objective |
+| 11  | Is the bot accessible to voice controlled virtual assistant?|Yes it should be accessible to voice controlled virtual assistant| Objective |
+| 12  |What is the time duration required to prepare the bot?|It should be prepared within four months| Constraint |
+| 13  |What is the size of the of the bot?|size should be 40cm*20cm| Constraint |
+| 14  |What is the weight of the bot?|It should weigh less than 1 Kg| Constraint |
+| 15  |Does the movement of bot co-ordinate with music tone?|Yes it should co-ordinate|Function|
+| 16  |Does the bot identify the keys of instrument?|Yes it should identify|Function|
+| 17  |Can the bot change musical tone automatically?| Yes it can change|Function|
 ### 1.3 List Of Objectives
 
 | Sl No | Objective |
@@ -61,8 +67,6 @@ should be piano and battery backup should be appropriate.
     tune.<br/>
  5. The bot can play on tunes within a given frequency of the musical
     tune.<br/>
- 6.The robot should be accessible through voice controlled virtual assistant<br/>
- 7.
 ****Problem Definition**<br/>**
 Design a musical bot which should play only moderate tunes and
 should identify the proper and definite keys of the instrument and
