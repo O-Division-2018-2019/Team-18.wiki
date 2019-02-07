@@ -9,15 +9,10 @@ continuous appearance of various types of robots in domestic and international m
 ranging from education, entertainment, medical care, to home care service. This is an indication that the
 scope of robot application has already been extended beyond the factory and entering our daily lives and
 various other fields.
-The gradually aging population distribution in this century and decreasing annual birth rates among
+we know that the gradually increasing population distribution in this century and decreasing annual birth rates among
 developing countries have led to the aging society and dramatic change to the productivity-generating
-young/middle-aged/elderly population structures. Thus it can be predicted the imaginary era of robots in
-future world will soon be developed and realized in human technology world following this trend. Unlike the
-market slowdown of industrial robots, service & entertainment robots have been highly regarded by most
-robotics research and market research agencies. In response to the trend and pulse of this era and based on the
-considerations of manufacturing cost and market demand, education, leisure, and entertainment types of
-robots are going to be the top choices for future investments. In this study we plan to focus our research on
-entertainment type keyboard instrument playing robots. 
+young/middle-aged/elderly population structures therfore it can be predicted the imaginary era of robots in
+future world will soon be developed and realized in human technology world following this trend.For the course of engineering exploration for our given need statement we plan to focus on design and develop the robot which can entertain the audience by playing any musical instrument.
 
 ### 1. Sources for information are
 1. https://youtu.be/IwuiOwZrzCM
