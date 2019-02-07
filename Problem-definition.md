@@ -24,9 +24,8 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 |-------|-----------|
 | 1     |The robot should be fully automated|
 | 2     |The robot should be user friendly|
-| 3     |The robot should be cost effective|
-| 4     |The robot should play only pleasant music|
-| 5     |The robot should be portable|
+| 3    |The robot should play only pleasant music|
+| 4     |The robot should be portable|
 
 ### 1.4 Segregated Objectives
 
@@ -86,11 +85,9 @@ affordable and also the bot should play pleasant music rather than
 unpleasant music also it should be portable so that the cost of the 
 bot should not exceed Rs. 5000 and should be prepared within 4
 months of time period and size of the bot should be around 40cm x
-20cm such that the weight of the bot should not exceed 1kg and the
-instrument played by the bot should be xylophone and battery
-backup should be appropriate. With all this objectives and
-constraints the bot should play only moderate tunes and should
+20cm such that the weight of the bot should not exceed 1kg and the bot should have battery
+backup and should be appropriate. the bot should play only moderate tunes and should
 identify the proper and definite keys of the instrument and change
-the musical tune automatically. The movement of the arms of the
+the musical tune automatically. The sound produced by the
 bot should be synchronised with the musical tune such that the
 frequency should be in a particular range.
