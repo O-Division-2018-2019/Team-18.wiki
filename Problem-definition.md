@@ -11,14 +11,13 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 | 1    | Which musical instrument should the bot play? |
 | 2    | What is the cost of the bot? |
 | 3    | Can the bot play fast and slow music? |
-| 4    | Should it run on battery or electrical power? |
-| 5    | What should be the colour of the bot? |
-| 6    | Is the musical bot fully automated or controlled manually? |
-| 7    | Is the bot portable? |
-| 8    | Should the bot display the song while it is playing? |
-| 9    | Should the bot play pleasant or unpleasant music? |
-| 10   | What time period the bot should play the music?  |
-| 11   | Is the bot accessible to any bluetooth device?|
+| 4    | What should be the colour of the bot? |
+| 5    | Is the musical bot fully automated or controlled manually? |
+| 6    | Is the bot portable? |
+| 7    | Should the bot display the song while it is playing? |
+| 8    | Should the bot play pleasant or unpleasant music? |
+| 9    | What time period the bot should play the music?  |
+| 10   | Is the bot accessible to any wireless connectivity?|
 | 12   | Is the bot accessible to voice controlled virtual assistant?|
 ### 1.3 List Of Objectives
 
@@ -29,8 +28,7 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 | 3     |The robot should play pleasant music|
 | 4     |The robot should be portable|
 | 5     |The robot should play music with co-relation among music theory and instrument keys and rhythms or frequencies.|
-| 6     |The robot should be accessible any of the bluetooth.|
-| 7     |The robot should be accessible through voice controlled virtual assistant|
+| 6     |The robot should be accessible through voice controlled virtual assistant|
 ### 1.4 Segregated Objectives
 
 |Category 1: Cost |Category 2: Performance|Category 3: User Friendly|
@@ -44,11 +42,10 @@ unpleasant music and it should be portable and should be accessible through voic
 
 ### 1.5 Constraints to the problem
 1.  Cost of the musical bot (Rs.5000).<br/>
-1.  The bot should be ready within the stipulated time(within 4 months).<br/>
-1.  Size of the musical bot (40cm x 25cm).<br/>
-1.  Choice of instrument (Xylophone).<br/>
-1.  Weight of the bot (Within 1Kg).<br/>
-1.  Battery capacity of the bot to play tunes for a certain time.<br/>
+2.  The bot should be ready within the stipulated time(within 4 months).<br/>
+3.  Size of the musical bot (40cm x 25cm).<br/>
+4.  Choice of instrument (keyboard).<br/>
+5.  Weight of the bot (Within 1Kg).<br/>
 
 ****Problem Definition**<br/>**
 Design a musical bot so that the cost of the bot should not exceed Rs. 5000 and should be
@@ -60,11 +57,12 @@ should be piano and battery backup should be appropriate.
  1. The bot can play only moderate tunes.<br/>
  2. The bot should be able to identify the keys of the instrument.<br/>
  3. To change the musical tune automatically.<br/>
- 4. the movement of bot should sync with the musical
+ 4. the movement of bot coordinate with the musical
     tune.<br/>
  5. The bot can play on tunes within a given frequency of the musical
     tune.<br/>
-
+ 6.The robot should be accessible through voice controlled virtual assistant<br/>
+ 7.
 ****Problem Definition**<br/>**
 Design a musical bot which should play only moderate tunes and
 should identify the proper and definite keys of the instrument and
