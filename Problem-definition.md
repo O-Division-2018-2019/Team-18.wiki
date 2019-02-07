@@ -50,13 +50,13 @@ unpleasant music and it should be portable.
 Design a musical bot so that the cost of the bot should not exceed Rs. 5000 and should be
 prepared within 4 months of time period and size of the bot should be around 40cm x 20cm
 such that the weight of the bot should not exceed 1kg and the instrument played by the bot
-should be xylophone and battery backup should be appropriate.
+should be piano and battery backup should be appropriate.
 
 ### 1.6 Functions of the musical bot 
  1. The bot can play only moderate tunes.<br/>
  2. The bot should be able to identify the keys of the instrument.<br/>
  3. To change the musical tune automatically.<br/>
- 4. The movement of the arms of the bot should sync with the musical
+ 4. the movement of bot should sync with the musical
     tune.<br/>
  5. The bot can play on tunes within a given frequency of the musical
     tune.<br/>
