@@ -8,25 +8,29 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 
 | Q No | Questions |
 |------|-----------|
-| 1    | Which musical instrument bot should the bot play? |
-| 2    | What should be the cost of the bot? |
-| 3    | Should the bot play fast or slow music? |
+| 1    | Which musical instrument should the bot play? |
+| 2    | What is the cost of the bot? |
+| 3    | Can the bot play fast and slow music? |
 | 4    | Should it run on battery or electrical power? |
 | 5    | What should be the colour of the bot? |
-| 6    | Whether the musical bot should be fully automated or controlled manually? |
-| 7    | Should the bot be portable? |
+| 6    | Is the musical bot fully automated or controlled manually? |
+| 7    | Is the bot portable? |
 | 8    | Should the bot display the song while it is playing? |
 | 9    | Should the bot play pleasant or unpleasant music? |
 | 10   | What time period the bot should play the music?  |
+| 11   | Is the bot accessible to any bluetooth device?|
+| 12   | Is the bot accessible to voice controlled virtual assistant?|
 ### 1.3 List Of Objectives
 
 | Sl No | Objective |
 |-------|-----------|
 | 1     |The robot should be fully automated|
 | 2     |The robot should be user friendly|
-| 3    |The robot should play only pleasant music|
+| 3     |The robot should play pleasant music|
 | 4     |The robot should be portable|
-
+| 5     |The robot should play music of different frequencies.|
+| 6     |The robot should be accessible any of the bluetooth.|
+| 7     |The robot should be accessible through voice controlled virtual assistant|
 ### 1.4 Segregated Objectives
 
 |Category 1: Cost |Category 2: Performance|Category 3: User Friendly|
@@ -35,8 +39,8 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 
 **Problem Definition**<br/>
 Design a automated musical bot which should be user friendly and
-affordable and also should play pleasant music rather than
-unpleasant music and it should be portable. 
+affordable and also should play pleasant music of various frequencies rather than
+unpleasant music and it should be portable and should be accessible through voice controlled assistant(google assistant) 
 
 ### 1.5 Constraints to the problem
 1.  Cost of the musical bot (Rs.5000).<br/>
@@ -81,8 +85,8 @@ the frequency should be in a particular range.
 ### 1.8 Problem Definition(Objectives)
 
 Design a automated musical bot which should be user friendly and
-affordable and also the bot should play pleasant music rather than
-unpleasant music also it should be portable so that the cost of the 
+affordable and also the bot should play pleasant music whose frequency can be adjusted rather than
+unpleasant music it should be accessible to bluetooth or voice controlled virtual assistant and also it should be portable so that the cost of the 
 bot should not exceed Rs. 5000 and should be prepared within 4
 months of time period and size of the bot should be around 40cm x
 20cm such that the weight of the bot should not exceed 1kg and the bot should have battery
