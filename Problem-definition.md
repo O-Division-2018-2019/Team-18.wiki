@@ -46,7 +46,7 @@ unpleasant music and it should be portable.
 1.  Weight of the bot (Within 1Kg).<br/>
 1.  Battery capacity of the bot to play tunes for a certain time.<br/>
 
-**Problem Definition**<br/>
+****Problem Definition**<br/>**
 Design a musical bot so that the cost of the bot should not exceed Rs. 5000 and should be
 prepared within 4 months of time period and size of the bot should be around 40cm x 20cm
 such that the weight of the bot should not exceed 1kg and the instrument played by the bot
@@ -61,7 +61,7 @@ should be piano and battery backup should be appropriate.
  5. The bot can play on tunes within a given frequency of the musical
     tune.<br/>
 
-**Problem Definition**<br/>
+****Problem Definition**<br/>**
 Design a musical bot which should play only moderate tunes and
 should identify the proper and definite keys of the instrument and
 change the musical tune automatically. The movement of the arms
