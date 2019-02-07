@@ -28,14 +28,14 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 | 2     |The robot should be user friendly|
 | 3     |The robot should play pleasant music|
 | 4     |The robot should be portable|
-| 5     |The robot should play music of different frequencies.|
+| 5     |The robot should play music with co-relation among music theory and instrument keys and rhythms or frequencies.|
 | 6     |The robot should be accessible any of the bluetooth.|
 | 7     |The robot should be accessible through voice controlled virtual assistant|
 ### 1.4 Segregated Objectives
 
 |Category 1: Cost |Category 2: Performance|Category 3: User Friendly|
 |----------------|----------------------|------------------------|
-|The robot should be affordable|The robot should be able to work until the musical tone ends|The robot should be easily operated by every person|
+|The robot should be affordable|The robot should be able to work until the musical tone ends with co-relation between music theory and instrument keys|The robot should be easily operated by every person|
 
 **Problem Definition**<br/>
 Design a automated musical bot which should be user friendly and
@@ -85,7 +85,7 @@ the frequency should be in a particular range.
 ### 1.8 Problem Definition(Objectives)
 
 Design a automated musical bot which should be user friendly and
-affordable and also the bot should play pleasant music whose frequency can be adjusted rather than
+affordable and also the bot should play pleasant music with co-relation between music theory and instrument keys and rhythms whose frequency can be adjusted rather than
 unpleasant music it should be accessible to bluetooth or voice controlled virtual assistant and also it should be portable so that the cost of the 
 bot should not exceed Rs. 5000 and should be prepared within 4
 months of time period and size of the bot should be around 40cm x
