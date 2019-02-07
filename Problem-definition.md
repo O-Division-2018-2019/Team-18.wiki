@@ -31,7 +31,7 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 
 |Category 1: Cost |Category 2: Performance|Category 3: User Friendly|
 |----------------|----------------------|------------------------|
-|The robot should be affordable|The robot should be able to work until the musical tone ends|The robot should be operated by every person|
+|The robot should be affordable|The robot should be able to work until the musical tone ends|The robot should be easily operated by every person|
 
 **Problem Definition**<br/>
 Design a automated musical bot which should be user friendly and
