@@ -94,15 +94,14 @@ Battery: A battery is a device, which consists of various voltaic cells. Each vo
 
 ## References
 
-(1) www.google.com<br/>
-(2) www.instructables.com<br/>
-(3) www.engineersgarage.com<br/>
-(4) www.Wikipedia.com<br/>
-(5) www.Youtube.com<br/>
-(6) www.laughingsquid.com<br/>
-(7) www.sciencemag.org<br/>
-(8) www.makezine.com<br/>
-
+1. https://goo.gl/images/97Aju6
+1. https://youtu.be/mC0DbL9H6cM
+1. https://youtu.be/PtI8JBF0pCU
+1. https://gizmodo.com/marvel-at-this-bagpipe-playing-robot-and-then-cringe-a-1791253214 
+1. https://laughingsquid.com/arpeggio-a-robotic-player-piano-system-that-flawlessly-plays-the-instrument-like-a-human/
+1. https://www.sciencemag.org/news/2018/12/listen-piano-playing-robot-hit-all-right-notes?r3f_986=http://www.google.com/ 
+1. https://create.arduino.cc/projecthub/Netcamprojects/arduino-powered-player-pianos-and-player-xylophones-d4e36d?ref=tag&ref_id=music&offset=51 
+1. https://www.instructables.com/id/Ardu-McDuino-Bagpipe-Playing-Robot-chanter/
 
 
 
