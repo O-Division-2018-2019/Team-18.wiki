@@ -60,23 +60,24 @@ such that the weight of the bot should not exceed 1kg and the instrument played 
 should be piano and battery backup should be appropriate.
 
 ### 1.6 Functions of the musical bot 
- 1. The bot can play only moderate tunes.<br/>
+ 1. The bot can play only moderate tunes(optimum volume).<br/>
  2. The bot should be able to identify the keys of the instrument.<br/>
  3. To change the musical tune automatically.<br/>
- 4. the movement of bot coordinate with the musical
+ 4. the movement of bot must coordinate with the musical
     tune.<br/>
  5. The bot can play on tunes within a given frequency of the musical
     tune.<br/>
- 6. The bot plays the songs according to the tune.
- 7. The bot is connected to the virtual assistant.
- 8. The bot contains sensors which detect the manual interpretation.
- 9. The bot displays color led lights during the on condition so that it looks attractive.   
+ 6. The bot should respond easily to wireless device or virtual assistant.<br/>
+ 7. The bot should play a particular music tune for specific duration.<br/>
+ 8. The bot should repeat the particular music tune if it is asked to do so.<br/>
+ 9. The bot should indicate its mode whether it is on or off with a coloured light.<br/> 
+
 ****Problem Definition**<br/>**
 Design a musical bot which should play only moderate tunes and
 should identify the proper and definite keys of the instrument and
-change the musical tune automatically. The movement of the arms
+change the musical tune automatically and should repeat a particular tune if it is asked to do so and it should play a particular tune for fixed duration. The movement of the arms
 of the bot should be synchronised with the musical tune such that
-the frequency should be in a particular range. 
+the frequency should be in a particular range.it should indicate the mode whether it is on or off with a indicating light. 
 
 ### 1.7 Pair wise Comparison Chart (PCC)
 
