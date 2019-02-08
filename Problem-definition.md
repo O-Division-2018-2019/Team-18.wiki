@@ -11,7 +11,7 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 | 1    | Which musical instrument should the bot play? |The robot should play keyboard| Constraint |
 | 2    | What is the cost of the bot? |It should not exceed Rs.5000| Constraint |
 | 3    | Can the bot play fast and slow music? |it should play optimum music| Function |
-| 4    | What should be the colour of the bot? |
+| 4    | What should be the colour of the bot? |any faint colour|Constraint|
 | 5    | Is the musical bot fully automated or controlled manually? |It should be fully automated| Objective |
 | 6    | Is the bot portable? |Yes it should be portable| Objective |
 | 7    | Should the bot display the song while it is playing? |Yes it should display song| Function |
