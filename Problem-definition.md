@@ -67,6 +67,10 @@ should be piano and battery backup should be appropriate.
     tune.<br/>
  5. The bot can play on tunes within a given frequency of the musical
     tune.<br/>
+ 6. The bot plays the songs according to the tune.
+ 7. The bot is connected to the virtual assistant.
+ 8. The bot contains sensors which detect the manual interpretation.
+ 9. The bot displays color led lights during the on condition so that it looks attractive.   
 ****Problem Definition**<br/>**
 Design a musical bot which should play only moderate tunes and
 should identify the proper and definite keys of the instrument and
