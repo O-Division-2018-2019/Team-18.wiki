@@ -68,7 +68,6 @@ should be piano and battery backup should be appropriate.
  5. The bot can play on tunes within a given frequency of the musical
     tune.<br/>
  6. The bot should respond easily to wireless device or virtual assistant.<br/>
- 7. The bot should play a particular music tune for specific duration.<br/>
  8. The bot should repeat the particular music tune if it is asked to do so.<br/>
  9. The bot should indicate its mode whether it is on or off with a coloured light.<br/> 
 
