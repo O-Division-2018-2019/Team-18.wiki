@@ -8,23 +8,20 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 
 | Q No | Questions |  Answers  |          |
 |------|-----------|-----------|----------|
-| 1    | Which musical instrument should the bot play? |The robot should play keyboard| Constraint |
+| 1    | Which musical instrument should the bot play? |The robot should play keyboard| Objective |
 | 2    | What is the cost of the bot? |It should not exceed Rs.5000| Constraint |
 | 3    | Can the bot play fast and slow music? |it should play optimum music| Function |
 | 4    | What should be the colour of the bot? |any faint colour|Constraint|
 | 5    | Is the musical bot fully automated or controlled manually? |It should be fully automated| Objective |
 | 6    | Is the bot portable? |Yes it should be portable| Objective |
-| 7    | Should the bot display the song while it is playing? |Yes it should display song| Function |
-| 8    | Should the bot play pleasant or unpleasant music? |It should play pleasant music| Objective |
-| 9    | What time period the bot should play the music?  |It should play music for desired period of time| Objective |
-| 10   | Is the bot accessible to any wireless connectivity?|Yes it should be accessible to wireless connectivity| Objective |
-| 11  | Is the bot accessible to voice controlled virtual assistant?|Yes it should be accessible to voice controlled virtual assistant| Objective |
-| 12  |What is the time duration required to prepare the bot?|It should be prepared within four months| Constraint |
-| 13  |What is the size of the of the bot?|size should be 40cm*20cm| Constraint |
-| 14  |What is the weight of the bot?|It should weigh less than 1 Kg| Constraint |
-| 15  |Does the movement of bot co-ordinate with music tone?|Yes it should co-ordinate|Function|
-| 16  |Does the bot identify the keys of instrument?|Yes it should identify|Function|
-| 17  |Can the bot change musical tone automatically?| Yes it can change|Function|
+| 7    | Should the bot display the song it is playing? |Yes it should display song| Function |
+| 8    | What intervals of time the bot should play the music?  |It should play music for desired period of time| Objective |
+| 9    | Is the bot accessible to any wireless connectivity?|Yes it is accessible to wireless connectivity| Function |
+| 10   |What is the time duration required to prepare the bot?|It should be prepared within four months| Constraint |
+| 11   |What is the size of the of the bot?|size should be 40cm*20cm| Constraint |
+| 12   |What is the weight of the bot?|It should weigh less than 1 Kg| Constraint |
+| 13   |Does the bot identify the different keys of instrument?|Yes it should identify| Objective|
+
 ### 1.3 List Of Objectives
 
 | Sl No | Objective |
@@ -33,13 +30,12 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 | 2     |The robot should be user friendly|
 | 3     |The robot should play pleasant music|
 | 4     |The robot should be portable|
-| 5     |The robot should play music with co-relation among music theory and instrument keys and rhythms or frequencies.|
-| 6     |The robot should be accessible through voice controlled virtual assistant|
+| 5     |The robot should have wireless connectivity|
 ### 1.4 Segregated Objectives
 
 |Category 1: Cost |Category 2: Performance|Category 3: User Friendly|
 |----------------|----------------------|------------------------|
-|The robot should be affordable|The robot should be able to work until the musical tone ends with co-relation between music theory and instrument keys|The robot should be easily operated by every person|
+|The robot should be affordable|The robot should be able to identify the different keys of instrument and play pleasant music|The robot should be easily operated by every person|
 
 **Problem Definition**<br/>
 Design a automated musical bot which should be user friendly and
@@ -60,24 +56,13 @@ such that the weight of the bot should not exceed 1kg and the instrument played 
 should be piano and battery backup should be appropriate.
 
 ### 1.6 Functions of the musical bot 
- 1. The bot can play only moderate tunes(optimum volume).<br/>
- 2. The bot should be able to identify the keys of the instrument.<br/>
- 3. To change the musical tune automatically.<br/>
- 4. the movement of bot must coordinate with the musical
-    tune.<br/>
- 5. The bot can play on tunes within a given frequency of the musical
-    tune.<br/>
- 6. The bot should respond easily to wireless device or virtual assistant.<br/>
- 8. The bot should repeat the particular music tune if it is asked to do so.<br/>
- 9. The bot should indicate its mode whether it is on or off with a coloured light.<br/> 
+ 1. The bot can play fast and slow music.<br/>
+ 2. The bot responds easily to wireless device and virtual assistant.<br/>
+ 3. The bot indicates on and off mode with led light.<br/> 
+ 4. The bot displays the song it is currently playing.<br/>
 
 ****Problem Definition**<br/>**
-Design a musical bot which should play only moderate tunes and
-should identify the proper and definite keys of the instrument and
-change the musical tune automatically and should repeat a particular tune if it is asked to do so and it should play a particular tune for fixed duration. The movement of the arms
-of the bot should be synchronised with the musical tune such that
-the frequency should be in a particular range.it should indicate the mode whether it is on or off with a indicating light. 
-
+Design a musical bot which should play fast and slow music,responds easily to wireless device and virtual assistant,indicates on and off mode with led light,displays the song it is currently playing.
 ### 1.7 Pair wise Comparison Chart (PCC)
 
 |           |User Friendly|Cost effective|Fully automated|Pleasant music|Portable|total score|
@@ -91,13 +76,10 @@ the frequency should be in a particular range.it should indicate the mode whethe
 ### 1.8 Problem Definition(Objectives)
 
 Design a automated musical bot which should be user friendly and
-affordable and also the bot should play pleasant music with co-relation between music theory and instrument keys and rhythms whose frequency can be adjusted rather than
-unpleasant music it should be accessible to bluetooth or voice controlled virtual assistant and also it should be portable so that the cost of the 
+affordable. The bot should also play slow and pleasant music. 
+ It should be accessible to bluetooth or virtual assistant. Also it should be portable, the cost of the 
 bot should not exceed Rs. 5000 and should be prepared within 4
-months of time period and size of the bot should be around 40cm x
-20cm such that the weight of the bot should not exceed 1kg and the bot should have battery
-backup and should be appropriate. the bot should play only moderate tunes and should
-identify the proper and definite keys of the instrument and change
-the musical tune automatically. The sound produced by the
-bot should be synchronised with the musical tune such that the
-frequency should be in a particular range.
+months of time period. The size of the bot should be around 40cm x
+20cm and the weight of the bot should not exceed 1kg .The bot should have good battery
+backup. The bot should play desired tunes and should
+identify the different keys of the instrument.
