@@ -40,7 +40,18 @@ For an upcoming event in KLETECH there is a need for robot which can play musica
 **Problem Definition**<br/>
 Design a automated musical bot which should be user friendly and
 affordable and also should play pleasant music of various frequencies rather than
-unpleasant music and it should be portable and should be accessible through voice controlled assistant(google assistant) 
+unpleasant music and it should be portable and should be accessible through virtual controlled assistant 
+### 1.7 Pair wise Comparison Chart (PCC)
+
+
+|           |User Friendly|Cost effective|Fully automated|Pleasant music|Portable|total score|
+|-----------|-------------|--------------|---------------|--------------|--------|-----------|
+|User Friendly| *** |1|1|1|1|4|
+|Cost Effective|0|***|1|1|1|3|
+|Fully Automated|0|0|***|1|1|2|
+|Pleasant music|0|1|1|***|1|3|
+|Portable|0|0|0|0|***|0| 
+
 
 ### 1.5 Constraints to the problem
 1.  Cost of the musical bot (Rs.5000).<br/>
@@ -56,22 +67,16 @@ such that the weight of the bot should not exceed 1kg and the instrument played 
 should be piano and battery backup should be appropriate.
 
 ### 1.6 Functions of the musical bot 
- 1. The bot can play fast and slow music.<br/>
- 2. The bot responds easily to wireless device and virtual assistant.<br/>
- 3. The bot indicates on and off mode with led light.<br/> 
- 4. The bot displays the song it is currently playing.<br/>
+ 
+ 1. The bot responds easily to wireless device and virtual assistant.<br/>
+ 2. The bot indicates on and off mode with led light.<br/> 
+ 3. The bot displays the song it is currently playing.<br/>
+ 4. Directly through a microphone,amplifying the audio signals.This serves as a machine's ear(for amplification)
+ 5. Programmable- can be programmed to play any composition that is limited within an octave.
+ 6. Adjustable tempo-the tempo that it will be following while playing the instrument can be set in the code only.
 
 ****Problem Definition**<br/>**
 Design a musical bot which should play fast and slow music,responds easily to wireless device and virtual assistant,indicates on and off mode with led light,displays the song it is currently playing.
-### 1.7 Pair wise Comparison Chart (PCC)
-
-|           |User Friendly|Cost effective|Fully automated|Pleasant music|Portable|total score|
-|-----------|-------------|--------------|---------------|--------------|--------|-----------|
-|User Friendly| *** |1|1|1|1|4|
-|Cost Effective|0|***|1|1|1|3|
-|Fully Automated|0|0|***|1|1|2|
-|Pleasant music|0|1|1|***|1|3|
-|Portable|0|0|0|0|***|0| 
 
 ### 1.8 Problem Definition(Objectives)
 
