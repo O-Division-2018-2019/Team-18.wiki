@@ -74,6 +74,7 @@ should be piano and battery backup should be appropriate.
  4. Directly through a microphone,amplifying the audio signals.This serves as a machine's ear(for amplification)
  5. Programmable- can be programmed to play any composition that is limited within an octave.
  6. Adjustable tempo-the tempo that it will be following while playing the instrument can be set in the code only.
+ 7.
 
 ****Problem Definition**<br/>**
 Design a musical bot which should play fast and slow music,responds easily to wireless device and virtual assistant,indicates on and off mode with led light,displays the song it is currently playing.
