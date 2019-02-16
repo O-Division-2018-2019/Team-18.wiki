@@ -25,7 +25,7 @@ Design an automated musical bot which should be user friendly and affordable and
 ****Function 2****:The bot should be able to identify the keys of element.
 * Sub function : Identification of keys
 * Mean 1:IR sensors
-* Mean 2: color detector  
+* Mean 2: colour detector  
 * Mean 3: by dimensional analysis
 
 ****Function 3****:Design of bot
