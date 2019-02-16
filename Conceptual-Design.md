@@ -53,7 +53,7 @@ Design an automated musical bot which should be user friendly and affordable and
 |Identification of keys| IR sensors |Colour detector |Dimensional analysis| 
 |Number of arms|Two arm bot |	Single arm bot |-------------|
 |holding of mallets|  screws	|  end effector	| clamps|
-|Indication |Beep |LED 	Display|
+|Indication |Beep |LED |	Display|
  
 # **Glass Box:**
 |User enter tune|Bot recognition.|
