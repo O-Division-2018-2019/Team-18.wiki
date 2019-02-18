@@ -19,7 +19,6 @@ Design an automated musical bot which should be user friendly and affordable and
 * Sub function : Entering the type of tune(ACCEPTING)
 * Mean 1: Bluetooth
 * Mean 2: Manually 
-* Mean 3: voice recognition
 
 
 ****Function 2****:The bot should be able to identify the keys of element.
@@ -29,31 +28,29 @@ Design an automated musical bot which should be user friendly and affordable and
 * Mean 3: by dimensional analysis
 
 ****Function 3****:Design of bot
-* Sub function : Number of arms
-* Mean 1: Two arm bot.
-* Mean 2: Single arm bot.
-* Mean 3: -----
+* Sub function : movement
+* mean 1:linkages
+* mean 2:rack and pinion
+* mean 3:sliding mechanism
 
 **Function 4:** Playing of tune 
 * Sub function : holding of mallets
 * Mean 1: through screws. 
-* Mean 2 : end effector.
-* Mean 3:clamps.
+* Mean 2:clamps.
 
 ****Function 5****: After the completion of tune there should be an indication.
 * Sub function : Indication
 * Mean 1:Beep
 * Mean 2: LED 
-* Mean 3: Display
   
 ### Morphological Chart:
 | Sub Function |Mean 1	|Mean 2|Mean 3|
 |--------------|---------|------|-----|
-|Entering the type of tune(ACCEPTING)|Bluetooth| Manually |Voice recognition| 
+|Entering the type of tune(ACCEPTING)|Bluetooth| Manually |----| 
 |Identification of keys| IR sensors |Colour detector |Dimensional analysis| 
-|Number of arms|Two arm bot |	Single arm bot |-------------|
-|holding of mallets|  screws	|  end effector	| clamps|
-|Indication |Beep |LED |	Display|
+|holding of mallets|  screws	|--------| clamps|
+|Indication |Beep |LED|------|
+|movement |linkages|rack and pinion|sliding mechanism|rack and pinion|
  
 # **Glass Box:**
 |User enter tune|Bot recognition.|
