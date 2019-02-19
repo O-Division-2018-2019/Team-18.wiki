@@ -16,6 +16,8 @@ Design an automated musical bot which should be user friendly and affordable and
 
 ## **Function tree**
   ![screenshot 7](https://user-images.githubusercontent.com/47130842/52986467-b6f95400-341d-11e9-8591-67cd4e98a83b.png)
+### **Glass Box:**
+![whatsapp image 2019-02-19 at 8 57 25 am](https://user-images.githubusercontent.com/47130842/52988632-0774af80-3426-11e9-96c0-57a011d1e422.jpeg)
 
 ### Morphological Chart:
 | Sub Function |Mean 1	|Mean 2|Mean 3|
@@ -26,8 +28,6 @@ Design an automated musical bot which should be user friendly and affordable and
 |Indication |Beep |LED|------|
 |movement |linkages|sliding mechanism|rack and pinion|
  
-# **Glass Box:**
-![whatsapp image 2019-02-19 at 8 57 25 am](https://user-images.githubusercontent.com/47130842/52988632-0774af80-3426-11e9-96c0-57a011d1e422.jpeg)
 
 
 
