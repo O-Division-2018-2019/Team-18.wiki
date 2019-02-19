@@ -27,6 +27,8 @@ Design an automated musical bot which should be user friendly and affordable and
 |movement |linkages|sliding mechanism|rack and pinion|
  
 # **Glass Box:**
+![whatsapp image 2019-02-19 at 8 57 25 am](https://user-images.githubusercontent.com/47130842/52988632-0774af80-3426-11e9-96c0-57a011d1e422.jpeg)
+
 
 
 
