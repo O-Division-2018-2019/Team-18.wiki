@@ -29,3 +29,13 @@
 |    |Pleasant music|0|The given design plays the similar music when compared to datum|
 | |Portability|+|The given design is smaller in size hence it is more portable |
 |  |User friendly | - |Given design is not so user friendly because of its complex nature compared to datum |
+|  2  |Fully automated| + |The given design does not need any manual operation it is highly automatic due it use of servo motors and IR sensors|
+|  |Cost effective|++ |The cost of the given design is less because  the components are made of either wood or plastic but not metal which will reduce its cost|
+| |Pleasant music|-|Due to use of single mallet rather than many mallets or hand makes the system to play music which is not very pleasant|
+| |Portability|+|The given design is very compact in size and mass is less than 2 kg hence it is easily portable|
+| |User friendly|+|The given design is user friendly in nature because its working is simple and it does not include any complex mechanisms|
+| 3 |Fully automated|+|The given design consists of input assistants like bluetooth and key sensors made of IR sensors hence it is automatic in nature|
+|  |Cost effective|-|The given design is made of many servo motors and requires metallic instruments which increases it cost|
+|  |Pleasant music|+|Due use of many motors and mallets to play keyboard the given model can play various tunes leading to production of pleasant music|
+| |Portability| 0 |The given design has size and weight same as compared to datum which in turn is same as objectives hence it is easily portable| 
+| |User friendly| - |The given design is complex in nature compared to datum hence it is not user friendly|
