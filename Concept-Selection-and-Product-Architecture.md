@@ -39,3 +39,35 @@
 |  |Pleasant music|+|Due use of many motors and mallets to play keyboard the given model can play various tunes leading to production of pleasant music|
 | |Portability| 0 |The given design has size and weight same as compared to datum which in turn is same as objectives hence it is easily portable| 
 | |User friendly| - |The given design is complex in nature compared to datum hence it is not user friendly|
+
+### Identified subsystems list
+|Sl.No|Sub system name|
+|-----|---------------|
+|1|Input accepting system|
+|2|sliding mechanism system|
+|3|output or musical sound producing system|
+### System interaction details
+           Subsystem 1
+|     |sub system 2|sub system 3|
+|-----|------------|------------|
+|Energy interaction|   |   |
+|data interaction|  |    |
+|Material interaction|   |   |
+|spatial interaction|   |   |
+
+          Subsystem 2
+|     |sub system 1|sub system 3|
+|-----|------------|------------|
+|Energy interaction|   |   |
+|data interaction|  |    |
+|Material interaction|   |   |
+|spatial interaction|   |   |
+
+        Subsystem 3
+|     |sub system 1|sub system 25|
+|-----|------------|------------|
+|Energy interaction|   |   |
+|data interaction|  |    |
+|Material interaction|   |   |
+|spatial interaction|   |   |
+
