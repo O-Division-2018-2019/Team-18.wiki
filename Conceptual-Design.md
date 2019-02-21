@@ -9,12 +9,12 @@ Design an automated musical bot which should be user friendly and affordable and
 ###  **Functions**
 1.	The bot can play up to 2 tunes.
 2.	The bot should be able to identify the keys of element.
-3.	The movement of the arms should be synchronized.
-4.	The bot should play for about 1 min.
-5.	After the completion of the tune there should be an indication.
-6.	The bot should be able to hold the  mallet.
+3.	The bot should play for about 1 min.
+4.	After the completion of the tune there should be an indication.
+5.	The bot should be able to hold the  mallet.
 
 ## **Function tree**
+![whatsapp image 2019-02-21 at 10 11 02 am](https://user-images.githubusercontent.com/47130917/53144298-b4cffa80-35c1-11e9-9078-a8b968f9cbc0.jpeg)
 
 ### **Glass Box:**
 ![whatsapp image 2019-02-19 at 8 57 25 am](https://user-images.githubusercontent.com/47130842/52988632-0774af80-3426-11e9-96c0-57a011d1e422.jpeg)
