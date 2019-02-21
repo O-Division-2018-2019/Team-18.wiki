@@ -20,6 +20,7 @@
 |   Total    |       |  03  |  28   | ** |  05  |
 
 ***The best concept selected is Design 2
+![whatsapp image 2019-02-21 at 10 36 37 am](https://user-images.githubusercontent.com/47130917/53145176-34ab9400-35c5-11e9-8a24-8dcd3874038f.jpeg)
 
 ### Justifications:
 |Design Idea no|objective|Score given|Justification|
