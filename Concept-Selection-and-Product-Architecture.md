@@ -51,7 +51,7 @@
 |     |sub system 2|sub system 3|
 |-----|------------|------------|
 |Energy interaction|   |   |
-|data interaction|  |    |
+|data interaction| Yes |  yes  |
 |Material interaction|   |   |
 |spatial interaction|   |   |
 
@@ -61,7 +61,7 @@
 |Energy interaction|   |   |
 |data interaction|  |    |
 |Material interaction|   |   |
-|spatial interaction|   |   |
+|spatial interaction|   | Yes  |
 
         Subsystem 3
 |     |sub system 1|sub system 25|
