@@ -1,5 +1,6 @@
 # **Virtual Implementation**
 ### Problem definition
+Design an automated musical bot which should be user friendly and affordable and also it should be portable so that the cost of the bot should not exceed Rs. 5000 and should be prepared within 4 months of time period, size of the bot should be around 40 cm x 20 cm such that the weight of the bot should not exceed 1 kg and the instrument played by the bot should be keyboard and battery backup should be appropriate. With all these objectives and constraints the bot should play only moderate tunes for about 1 min. The bot should play 2 tunes and should identify the proper and definite keys of the instrument and change the musical tune automatically. The movement of the arms of the bot should be synchronized with the musical tune and after the completion of tune there should be indication.
 ## 3-D Model of the system
 ![githubpic](https://user-images.githubusercontent.com/47130917/54331020-196cfb00-463e-11e9-933c-0ec7c34ef787.PNG)
 ## 3-D Model of the subsystem 1
