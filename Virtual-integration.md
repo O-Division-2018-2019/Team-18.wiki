@@ -3,4 +3,5 @@
 # **Flow chart of entire system**
 ![WhatsApp Image 2019-03-14 at 8 20 57 AM (1)](https://user-images.githubusercontent.com/47130917/57300666-eeaa9a80-70f4-11e9-9ccb-7d21800844c2.jpeg)
 # **Circuit diagram of entire system**
-
+![WhatsApp Image 2019-03-14 at 8 25 27 AM](https://user-images.githubusercontent.com/47130917/57301112-da1ad200-70f5-11e9-9fc7-f017e19492bf.jpeg)
+# **BOM of full system**
