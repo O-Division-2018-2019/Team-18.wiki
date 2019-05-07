@@ -12,3 +12,7 @@ Fabrication plan:Using foam sheet we designed a case to fix the two servos and t
 |spatial interaction|  yes | 
 
 # Program
+![Screenshot (6)](https://user-images.githubusercontent.com/47130917/57315768-e3b23300-7111-11e9-987b-1fca37b4238f.png)
+
+# Sub system photo
+
