@@ -2,4 +2,5 @@
 ![WhatsApp Image 2019-05-07 at 5 14 58 PM](https://user-images.githubusercontent.com/47130917/57300150-d2f2c480-70f3-11e9-8eb0-85aaf0cae3a1.jpeg)
 # **Flow chart of entire system**
 ![WhatsApp Image 2019-03-14 at 8 20 57 AM (1)](https://user-images.githubusercontent.com/47130917/57300666-eeaa9a80-70f4-11e9-9ccb-7d21800844c2.jpeg)
+# **Circuit diagram of entire system**
 
