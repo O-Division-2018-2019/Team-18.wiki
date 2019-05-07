@@ -5,3 +5,4 @@
 # **Circuit diagram of entire system**
 ![WhatsApp Image 2019-03-14 at 8 25 27 AM](https://user-images.githubusercontent.com/47130917/57301112-da1ad200-70f5-11e9-9fc7-f017e19492bf.jpeg)
 # **BOM of full system**
+![WhatsApp Image 2019-05-07 at 6 30 54 PM](https://user-images.githubusercontent.com/47130917/57311342-160b6280-7109-11e9-839f-b04124e0fb9e.jpeg)
