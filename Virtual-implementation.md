@@ -15,3 +15,4 @@ Design an automated musical bot which should be user friendly and affordable and
 ![WhatsApp Image 2019-03-14 at 8 25 27 AM](https://user-images.githubusercontent.com/47130917/54332312-a6668300-4643-11e9-8676-40a8de25a294.jpeg)
 ## Flow chart of the system
 ![WhatsApp Image 2019-03-14 at 8 20 57 AM (1)](https://user-images.githubusercontent.com/47130917/54332174-090b4f00-4643-11e9-9bb1-d69d670c21f7.jpeg)
+![WhatsApp Image 2019-03-14 at 8 25 27 AM](https://user-images.githubusercontent.com/47130917/57277199-47604000-70c1-11e9-83a4-5491268e06a9.jpeg)
