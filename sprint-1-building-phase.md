@@ -16,24 +16,11 @@
 |spatial interaction|  yes | 
 
 # program:
- #include<servo.h>
- servo servo1;
-  int i;
-void setup()
-{ 
-  servo1.attach(9);
-serial.begin(9600);
-}
-int posb=40;
-if(posb<160)
-posb=posb+10;
-else
-{ 
-  posb= (25);
-  servo1.write(posb);
- delay(200);
-}
-## built sub system photo
+
+![WhatsApp Image 2019-05-07 at 9 01 42 PM](https://user-images.githubusercontent.com/47130917/57343603-a07fb080-7161-11e9-9b1f-d4ba9a089c04.jpeg)
+
+# Subsystem photo
+![WhatsApp Image 2019-05-07 at 5 14 58 PM (2)](https://user-images.githubusercontent.com/47130917/57343578-83e37880-7161-11e9-8586-da8a317bef60.jpeg)
 
 
 
