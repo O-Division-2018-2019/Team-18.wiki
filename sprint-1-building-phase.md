@@ -7,7 +7,7 @@
 * aluminum rod(8mm 15cm)
 ### plan: initially servo motor 886r is fitted on the foam base,and its movement is controlled with the help of audino coding.The pvc pipes are fitted and taking the measurement the aluminium rod and pipes are fitted.
 ## Interaction aspect details
-          Subsystem 2
+          Subsystem 1
 |     |sub system 1|
 |-----|------------|
 |Energy interaction| yes  |   
