@@ -5,7 +5,7 @@
 * pvc pipe(30 cm)
 * aluminium pipe (10mm 12cm)
 * aluminum rod(8mm 15cm)
-### plan: initially servo motor 886r is fitted on the foam base,and its movement is controlled with the help of audino coding.The pvc pipes are fitted and taking the measurement the aluminium rod and pipes are fitted.
+### plan: Using foam sheet we designed a case to fix the servo and this case was attached with aluminium angles to hold PVC pipes the case was fabricated using u-clamps and nut bolts.The servo motor 886r is fitted on the foam base,and its movement is controlled with the help of arduino coding.The pvc pipes are fitted and taking the appropriate measurement the aluminium rod and aluminium pipes are fitted.
 ## Interaction aspect details
           Subsystem 1
 |     |sub system 1|
